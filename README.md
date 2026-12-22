@@ -4,8 +4,6 @@ Aplikasi Shiny yang membantu investor memutuskan saham bank mana yang dibeli dan
 
 **Demo:** [GANTI_DENGAN_LINK_SHINYAPPS.IO]
 
-![Tampilan aplikasi](screenshot.png)
-
 ## Business understanding
 
 **Masalah.** Investor ritel dan analis sering memilih saham dari return masa lalu saja. Cara ini mengabaikan dua hal: kesehatan bank penerbitnya, dan saham yang bergerak searah sehingga risikonya menumpuk.
