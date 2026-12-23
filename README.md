@@ -15,7 +15,7 @@ Aplikasi R Shiny yang membantu investor memutuskan saham bank mana yang dibeli d
 **Pengguna dan keputusan.** Investor atau analis portofolio yang harus memutuskan (1) saham bank apa yang dibeli, (2) berapa porsi tiap saham, dan (3) berapa kerugian harian yang masih wajar ditanggung.
 
 **Pendekatan.**
-1. Seleksi fundamental: skor ROE 50%, PBV 30%, BOPO 20% dari 10 saham PRIMBANK10, ambil 5 teratas.
+1. Seleksi fundamental (data diambil dari bursa efek laporan keuangan tahun 2024): skor ROE 50%, PBV 30%, BOPO 20% dari 10 saham PRIMBANK10, ambil 5 teratas.
 2. Seleksi korelasi: pilih kombinasi saham dengan rata-rata korelasi terendah agar risiko tersebar.
 3. Alokasi dengan 4 metode: MVEP, Single Index Model, CAPM, Black-Litterman.
 4. Evaluasi: Sharpe Ratio dan VaR 95% (historical simulation) dalam persen dan rupiah.
