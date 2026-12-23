@@ -39,9 +39,7 @@ Portofolio **Single Index Model** dipilih karena Sharpe Ratio tertinggi (0,970),
 ## Keterbatasan
 - Single Index menaruh seluruh dana di satu saham, sehingga tidak terdiversifikasi.
 - Bobot dan evaluasi memakai data yang sama (in-sample), jadi hasilnya cenderung terlihat lebih baik dari kenyataan.
-- CAPM tidak wajar pada periode ini karena IHSG kalah dari risk-free rate.
-- Hasil dihitung dari data masa lalu, bukan jaminan atau saran investasi.
-- Data fundamental 2024 dari Stockbit (diambil 22 Juni 2025).
+- Data fundamental 2024 dari Burse Efek Laporan Keuangan (diambil 22 Juni 2025).
 
 ## Menjalankan
 ```r
