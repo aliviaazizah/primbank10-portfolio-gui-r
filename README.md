@@ -3,6 +3,7 @@
 Aplikasi R Shiny yang membantu investor memutuskan saham bank mana yang dibeli dan berapa porsi dananya, dengan risiko yang ditampilkan dalam rupiah.
 
 **Laporan lengkap:** https://aliviaazizah.github.io/primbank10-portfolio-gui-r/
+
 **Demo video:** https://drive.google.com/file/d/1Q8c2OKM-L9wEsW5B_xS09zfgBDmm9wIY/view?usp=sharing
 
 ![Demo aplikasi](images/demo.gif)
