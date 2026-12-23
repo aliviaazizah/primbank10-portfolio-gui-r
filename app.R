@@ -1,7 +1,7 @@
 # Jalankan sekali: install.packages(c("shiny", "bslib", "quantmod"))
 library(shiny); library(bslib); library(quantmod)
 
-# Fundamental 2024, sumber: Bursa Efek (diambil 22 Juni 2025)
+# Fundamental 2024, sumber: Stockbit (diambil 22 Juni 2025)
 fund <- data.frame(
   Kode = c("BBCA","BBNI","BBRI","BBTN","BDMN","BMRI","BNGA","BNLI","BRIS","PNBN"),
   ROE  = c(22.78,12.79,19.34,9.10,6.12,22.14,12.56,8.15,15.30,5.23),

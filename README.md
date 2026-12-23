@@ -1,8 +1,11 @@
 # Alokasi Investasi Saham Bank (PRIMBANK10)
 
-Aplikasi Shiny yang membantu investor memutuskan saham bank mana yang dibeli dan berapa porsi dananya, dengan risiko yang ditampilkan dalam rupiah.
+Aplikasi R Shiny yang membantu investor memutuskan saham bank mana yang dibeli dan berapa porsi dananya, dengan risiko yang ditampilkan dalam rupiah.
 
-**Demo:** [GANTI_DENGAN_LINK_SHINYAPPS.IO]
+**Laporan lengkap:** https://aliviaazizah.github.io/primbank10-portfolio-gui-r/
+**Aplikasi interaktif:** [GANTI_DENGAN_LINK_CONNECT_CLOUD]
+
+![Demo aplikasi](images/demo.gif)
 
 ## Business understanding
 
@@ -27,13 +30,18 @@ Saham terpilih: BBCA, BRIS, BNGA.
 | MVEP | 17,93% | 17,94% | 0,693 | 1,65% |
 | CAPM | 11,94% | 41,50% | 0,155 | 3,77% |
 
+![Bobot dana tiap model](images/bobot.png)
+![Peringkat model](images/evaluasi.png)
+![Rekomendasi dan alokasi](images/keputusan.png)
+
 ## Rekomendasi
 Portofolio **Single Index Model** dipilih karena Sharpe Ratio tertinggi (0,970), artinya return paling sepadan dengan risikonya. Untuk Rp 100 juta, kerugian harian di atas Rp 1,84 juta hanya terjadi sekitar 5% hari. Alokasinya 100% di BNGA. Jika investor menginginkan dana tersebar, MVEP (BBCA 43%, BRIS 5%, BNGA 52%) memiliki risiko terendah.
 
 ## Keterbatasan
 - Single Index menaruh seluruh dana di satu saham, sehingga tidak terdiversifikasi.
 - Bobot dan evaluasi memakai data yang sama (in-sample), jadi hasilnya cenderung terlihat lebih baik dari kenyataan.
-- Hasil dihitung dari data masa lalu, bukan jaminan.
+- CAPM tidak wajar pada periode ini karena IHSG kalah dari risk-free rate.
+- Hasil dihitung dari data masa lalu, bukan jaminan atau saran investasi.
 - Data fundamental 2024 dari Stockbit (diambil 22 Juni 2025).
 
 ## Menjalankan
@@ -44,4 +52,4 @@ shiny::runApp()
 Harga saham diambil langsung dari Yahoo Finance, jadi perlu internet.
 
 ## Teknologi
-R, Shiny, bslib, quantmod.
+R, Shiny, bslib, quantmod, Quarto.
